@@ -120,7 +120,7 @@ Prerequisites
 
 1.  Clone the Repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone (https://github.com/santhoshr2/JobConnect.git)
 cd JobConnect
 
 2.  Backend Setup
