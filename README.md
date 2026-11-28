@@ -127,6 +127,7 @@ cd JobConnect
 2.  Backend Setup
 
 cd backend
+
 npm install
 
 Create a `.env` file inside the backend folder and configure the required environment variables.
@@ -147,6 +148,7 @@ Start the backend using the script configured in `backend/package.json`.
 Open another terminal:
 
 cd frontend
+
 npm install
 
 Start the frontend using:
